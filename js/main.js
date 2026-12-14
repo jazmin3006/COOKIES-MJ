@@ -12,7 +12,21 @@ const FOOTER = `
 <footer class="site-footer"><div class="container">
   <div class="footer-main"><a class="footer-brand" href="index.html">Pequeños momentos,<span>grandes sabores.</span></a>
     <nav class="footer-links" aria-label="Enlaces del pie de página"><a href="productos.html">Productos</a><a href="nosotros.html">Nosotros</a><a href="pedidos.html">Hacer pedido</a><a href="contacto.html">Contacto</a></nav>
-    <div class="social-links"><a href="https://www.instagram.com/cookies._mj/" target="_blank" rel="noopener" aria-label="Instagram">◎</a><a href="https://wa.me/59164878509" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a></div>
+    <div class="social-links">
+      <a href="https://www.instagram.com/cookies._mj/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/59164878509" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M21 11.8a9 9 0 0 1-13.4 7.9L3 21l1.3-4.5A9 9 0 1 1 21 11.8Z"/>
+          <path d="M9 7.6c-.6-.1-1.4.5-1.4 1.5 0 2.5 3.7 6.3 6.4 6.8 1 .2 2.1-.3 2.4-1.1l.2-.8-2.7-1.4-.9 1a7 7 0 0 1-3.2-3.2l.8-.8-.9-2H9Z" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+    </div>
   </div><div class="footer-bottom"><span>© <span id="current-year"></span> Cookies MJ</span><span>Hecho para compartir algo dulce.</span></div>
 </div></footer>`;
 document.querySelector("#site-header")?.insertAdjacentHTML("afterbegin", HEADER);
